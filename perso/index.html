@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Les applis et sites faits par Thomas pour la maison : Petit Studio, Dragons & découvertes, L'aventure des sons, Monstre Box, Lé Kdo 2 Noyel.">
+<meta name="description" content="Les applis et sites faits par Thomas pour la maison : Petit Studio, Dragons & découvertes, L'aventure des sons, Monstre Box, Lé Kdo 2 Noyel, Ambiance Volley.">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Mes projets perso</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -115,9 +115,9 @@ footer { margin-top: 12px; padding-top: 20px; border-top: 1px solid var(--line);
 </style>
 <style>
 /* Couleurs propres à cette page (les fiches gardent le style de la page des outils de classe) */
-:root { --c-kids: #c2410c; --c-fetes: #7c3aed; }
-@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-kids: #ff9a62; --c-fetes: #b79cff; } }
-:root[data-theme="dark"] { --c-kids: #ff9a62; --c-fetes: #b79cff; }
+:root { --c-kids: #c2410c; --c-fetes: #7c3aed; --c-sport: #0f766e; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --c-kids: #ff9a62; --c-fetes: #b79cff; --c-sport: #5eead4; } }
+:root[data-theme="dark"] { --c-kids: #ff9a62; --c-fetes: #b79cff; --c-sport: #5eead4; }
 .back { color: var(--ink); font-weight: 700; text-decoration: none; }
 .back:hover { text-decoration: underline; text-underline-offset: 3px; }
 footer a { color: var(--ink); }
@@ -138,7 +138,7 @@ footer a { color: var(--ink); }
       <h1>Mes projets perso</h1>
       <p class="sub">Les applis et les sites faits pour la maison et la famille. Un clic pour ouvrir, un autre pour copier le lien à partager.</p>
     </div>
-    <span class="count">2 rubriques · 6 applis</span>
+    <span class="count">3 rubriques · 7 applis</span>
   </header>
 
   <div class="toolbar">
@@ -146,6 +146,7 @@ footer a { color: var(--ink); }
     <nav class="jump" aria-label="Aller à la rubrique">
       <a href="#enfants" style="--c: var(--c-kids)">Pour les enfants</a>
       <a href="#fetes" style="--c: var(--c-fetes)">En famille</a>
+      <a href="#sport" style="--c: var(--c-sport)">Sport</a>
     </nav>
   </div>
 
@@ -289,6 +290,36 @@ footer a { color: var(--ink); }
             <h4>Documents</h4>
             <ul>
               <li><a href="https://github.com/Anlito/noel" target="_blank" rel="noopener">Code source (GitHub)</a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="project" id="sport" style="--c: var(--c-sport)">
+      <div class="p-head">
+        <div class="p-level">Tablette · gymnase</div>
+        <h2>Sport</h2>
+        <p>Pour les matchs : tenir le score et mettre l'ambiance au bord du terrain.</p>
+        <span class="n">1 appli</span>
+      </div>
+      <div class="tools">
+        <article class="tool" data-project="ambiance-volley" style="--project-light: #0f766e; --project-dark: #5eead4">
+          <div class="who"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/></svg>En famille</div>
+          <div class="top">
+            <div class="badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c-2 4-2 9 0 9M12 12c4 1 8-1 9-3M12 12c-2 3-6 5-9 4"/></svg></div>
+            <div><div class="kind">Volley · tablette paysage</div><h3>Ambiance Volley</h3></div>
+          </div>
+          <p class="desc">Pour l'arbitre : score au toucher (sets de 25 points, 5e set en 15, 2 points d'écart), 2 temps morts par set avec musique de 30 s et buzzer, musiques entre les sets, effets Ace, Super attaque, Monster block, Sauvetage… Les musiques s'importent une fois dans la tablette (Réglages → Importer des sons).</p>
+          <div class="actions">
+            <a class="open" href="https://anlito.github.io/ambiance-volley/" target="_blank" rel="noopener">Ouvrir</a>
+            <button class="copy" type="button" data-url="https://anlito.github.io/ambiance-volley/">Copier le lien</button>
+          </div>
+          <p class="url">anlito.github.io/ambiance-volley</p>
+          <div class="more">
+            <h4>Documents</h4>
+            <ul>
+              <li><a href="https://github.com/Anlito/ambiance-volley#readme" target="_blank" rel="noopener">Mode d'emploi</a></li>
+              <li><a href="https://github.com/Anlito/ambiance-volley" target="_blank" rel="noopener">Code source (GitHub)</a></li>
             </ul>
           </div>
         </article>

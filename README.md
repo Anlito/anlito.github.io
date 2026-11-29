@@ -1,8 +1,9 @@
 # Mes outils de classe
 
 <!-- suivi-maintenance:debut -->
-## État du projet et améliorations documentées — 24 novembre 2026
+## État du projet et améliorations documentées — 29 novembre 2026
 
+- Page perso, nouvelle rubrique **Sport** (couleur `--c-sport`) : fiche **Ambiance Volley** (dépôt Anlito/ambiance-volley, https://anlito.github.io/ambiance-volley/). Score et ambiance sonore d'un match de volley pour l'arbitre ; les musiques ne sont pas dans le dépôt, elles s'importent dans la tablette. Compteurs de la page perso : 3 rubriques · 7 applis.
 - Page perso, fiche **La boîte à jeux** : description mise à jour, dix-sept jeux (La tour bancale et L’orchestre ajoutés). Même adresse : compteurs inchangés.
 - Page perso, fiche **La boîte à jeux** : description mise à jour, quinze jeux (Palet glissant et Quatre à la suite ajoutés). Même adresse : compteurs inchangés.
 - Page perso, fiche **La boîte à jeux** : description mise à jour, treize jeux (Œil de lynx, Paires cachées et Petits bolides ajoutés). Même adresse : compteurs inchangés.
@@ -68,7 +69,7 @@ Mettre à jour les compteurs (« N projets · N outils » en haut, « N outils �
 
 ## Page perso
 
-Les applis faites pour la maison et la famille ne vont pas dans `index.html` mais dans `perso/index.html` (https://anlito.github.io/perso/). Même principe : copier un bloc `<article class="tool">` dans la bonne rubrique (« Pour les enfants » ou « En famille ») et mettre à jour les compteurs (« N rubriques · N applis » en haut, « N applis » de la rubrique).
+Les applis faites pour la maison et la famille ne vont pas dans `index.html` mais dans `perso/index.html` (https://anlito.github.io/perso/). Même principe : copier un bloc `<article class="tool">` dans la bonne rubrique (« Pour les enfants », « En famille » ou « Sport ») et mettre à jour les compteurs (« N rubriques · N applis » en haut, « N applis » de la rubrique).
 
 | Rubrique | Appli | Adresse |
 |---|---|---|
@@ -78,6 +79,7 @@ Les applis faites pour la maison et la famille ne vont pas dans `index.html` mai
 | Pour les enfants | La boîte à jeux | https://anlito.github.io/boite-a-jeux/ |
 | En famille | Monstre Box | https://anlito.github.io/monstre-box/ |
 | En famille | Lé Kdo 2 Noyel | https://anlito.github.io/noel/ |
+| Sport | Ambiance Volley | https://anlito.github.io/ambiance-volley/ |
 
 ## Fichiers à télécharger
 
