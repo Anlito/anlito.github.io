@@ -1,8 +1,9 @@
 # Mes outils de classe
 
 <!-- suivi-maintenance:debut -->
-## État du projet et améliorations documentées — 29 novembre 2026
+## État du projet et améliorations documentées — 30 novembre 2026
 
+- Page perso, fiche **Ambiance Volley** : lien « Autre adresse : copie sur mon serveur » ajouté (https://ambiance-volley.212.80.192.167.sslip.io/, VPS Coolify, projet Perso, rubrique volley). L'adresse principale reste GitHub Pages : compteurs inchangés.
 - Page perso, nouvelle rubrique **Sport** (couleur `--c-sport`) : fiche **Ambiance Volley** (dépôt Anlito/ambiance-volley, https://anlito.github.io/ambiance-volley/). Score et ambiance sonore d'un match de volley pour l'arbitre ; les musiques ne sont pas dans le dépôt, elles s'importent dans la tablette. Compteurs de la page perso : 3 rubriques · 7 applis.
 - Page perso, fiche **La boîte à jeux** : description mise à jour, dix-sept jeux (La tour bancale et L’orchestre ajoutés). Même adresse : compteurs inchangés.
 - Page perso, fiche **La boîte à jeux** : description mise à jour, quinze jeux (Palet glissant et Quatre à la suite ajoutés). Même adresse : compteurs inchangés.
@@ -79,7 +80,7 @@ Les applis faites pour la maison et la famille ne vont pas dans `index.html` mai
 | Pour les enfants | La boîte à jeux | https://anlito.github.io/boite-a-jeux/ |
 | En famille | Monstre Box | https://anlito.github.io/monstre-box/ |
 | En famille | Lé Kdo 2 Noyel | https://anlito.github.io/noel/ |
-| Sport | Ambiance Volley | https://anlito.github.io/ambiance-volley/ |
+| Sport | Ambiance Volley | https://anlito.github.io/ambiance-volley/ (copie sur le VPS : https://ambiance-volley.212.80.192.167.sslip.io/) |
 
 ## Fichiers à télécharger
 
